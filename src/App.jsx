@@ -111,7 +111,7 @@ function App() {
     <div className={styles.app}>
       <div className={styles.header}>
         <div className={styles.headerContent}>
-          <h1 className={styles.logo}>Secure Messenger</h1>
+          <h1 className={styles.logo}>CipherLink</h1>
           <div className={styles.walletStatus}>
             {account ? (
               <div className={styles.connected}>
@@ -136,7 +136,7 @@ function App() {
       <div className={styles.container}>
         {!account ? (
           <div className={styles.welcome}>
-            <h2>Welcome to Secure Messenger</h2>
+            <h2>Welcome to CipherLink</h2>
             <p>Connect your wallet to get started with encrypted messaging on the blockchain.</p>
             <button
               className={styles.welcomeBtn}
